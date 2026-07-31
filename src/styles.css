@@ -418,6 +418,29 @@ p {
   pointer-events: none;
 }
 
+/* ========== POSTER ALL GUESTS ========== */
+.guests-poster {
+  background: var(--cream);
+  padding: clamp(2rem, 5vw, 3.5rem) 1.25rem;
+  display: grid;
+  place-items: center;
+}
+
+.guests-poster figure {
+  margin: 0;
+  width: min(420px, 88vw);
+  box-shadow: var(--shadow);
+  border-radius: 0.35rem;
+  overflow: hidden;
+  background: #f8f2e2;
+}
+
+.guests-poster img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 /* ========== PIÈCE DES CHATS ========== */
 .piece-section {
   background: var(--cream);
