@@ -418,6 +418,29 @@ p {
   pointer-events: none;
 }
 
+/* ========== POSTER ALL GUESTS ========== */
+.guests-poster {
+  background: var(--cream);
+  padding: clamp(2rem, 5vw, 3.5rem) 1.25rem;
+  display: grid;
+  place-items: center;
+}
+
+.guests-poster figure {
+  margin: 0;
+  width: min(420px, 88vw);
+  box-shadow: var(--shadow);
+  border-radius: 0.35rem;
+  overflow: hidden;
+  background: #f8f2e2;
+}
+
+.guests-poster img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 /* ========== PIÈCE DES CHATS ========== */
 .piece-section {
   background: var(--cream);
@@ -502,8 +525,24 @@ p {
 
 @media (min-width: 900px) {
   .piece-bottom {
-    grid-template-columns: 1.2fr 0.8fr;
+    grid-template-columns: 1.1fr 0.75fr 0.75fr;
   }
+}
+
+.piece-poster {
+  margin: 0;
+  justify-self: center;
+  width: min(300px, 80%);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  background: #fdf2d5;
+}
+
+.piece-poster img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .piece-title-row {
